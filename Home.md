@@ -14,11 +14,19 @@
 ![](https://raw.githubusercontent.com/FrancescaGirola/labmod17_ex2/master/img/tutorial/4.PNG)
 ho ruotato la gamba seguendo l'inclinazione del riferimento.
 ho applicato lo strumento mirror facendone un instance in modo tale da poter modificare entrambi gli oggetti contemporaneamente.![](https://raw.githubusercontent.com/FrancescaGirola/labmod17_ex2/master/img/tutorial/12.PNG)
+##fori
+ho inserito 4 loop costruendo un rettangolo, con lo strumento connect ho collegato i 4 vertici del rettangolo creando le diagonali e gli assi del rettangolo. Selezionato il vertice centro del rettangolo, ho usato lo strumento chamfer per creare un esagono. Ho ripetuto lo stesso procedimento per la superficie opposta.
+Dopo aver cancellato le superfici esagonali appena create, ho collegato i bordi usando lo strumento bridge.
+![](https://raw.githubusercontent.com/FrancescaGirola/labmod17_ex2/master/img/tutorial/bfdb.PNG)
 ## Modellazione seduta
 ho creato un parallelepipedo della stessa grandezza della seduta, ho arrotondato gli spigoli con loop di supporto.
-### foro
-ho inserito 4 loop costruendo un rettangolo; con lo strumento connect ho collegato i vertici creando le diagonali e gli assi del rettangolo. Selezionato il vertice centro del rettangolo, ho usato lo strumento chamfer per creare un esagono.
-Cancellando la superficie esagonale appena creata, si modellano i vertici del foro che oltrepassa la seduta. Ho collegato i bordi usando lo strumento bridge. ![](https://raw.githubusercontent.com/FrancescaGirola/labmod17_ex2/master/img/tutorial/3.PNG)
+per realizzare il foro ho usato lo stesso procedimento di questo punto***. Ho spostato i vertici per allungare l'esagono.
+![](https://raw.githubusercontent.com/FrancescaGirola/labmod17_ex2/master/img/tutorial/3.PNG)
 ## gradino
-
+![](https://raw.githubusercontent.com/FrancescaGirola/labmod17_ex2/master/img/tutorial/fbbfbf.PNG)
+## assi 
+![](https://raw.githubusercontent.com/FrancescaGirola/labmod17_ex2/master/img/tutorial/dvdv.PNG)![](https://raw.githubusercontent.com/FrancescaGirola/labmod17_ex2/master/img/tutorial/dvsvd.PNG)
+![](https://raw.githubusercontent.com/FrancescaGirola/labmod17_ex2/master/img/tutorial/eferfef.PNG)
+## assemblamento
+![](https://raw.githubusercontent.com/FrancescaGirola/labmod17_ex2/master/img/tutorial/ASDFYU.PNG)
 
